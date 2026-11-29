@@ -7,7 +7,7 @@ Most of my professional work lives in private company repositories; my public pr
 ### What I work with
 
 - **Front end:** React, Next.js, React Native (Expo), Tailwind CSS, Zustand
-- **Back end:** Node.js, NestJS, Fastify, REST, WebSockets, OAuth 2.1, JWT, role-based access control
+- **Back end:** Node.js, NestJS, Fastify, REST, GraphQL, WebSockets, OAuth 2.1, JWT, role-based access control
 - **Data:** PostgreSQL, MongoDB, Oracle Database
 - **Cloud and DevOps:** AWS, Google Cloud, Azure, Cloudflare, Docker, CI/CD
 - **Quality:** Jest, Vitest, Playwright, OpenTelemetry
